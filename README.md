@@ -13,7 +13,7 @@ A lightweight, multi-connection desktop download manager built in Python (`tkint
 - **Safe Removal & Directory Access:** Open the item's folder directly from the toolbar, and optionally move files to the Recycle Bin when removing items from the queue.
 
 ## Pre-built Release (Windows)
-The pre-compiled executable available in **[GitHub Releases](https://github.com/cale-minds/fast-downloader/releases)** (`FastDownloader-v0.1-beta-win64.zip`) is **for Windows (64-bit)**.
+The pre-compiled executable available in **[GitHub Releases](https://github.com/felipe-cale/fast-downloader/releases)** (`FastDownloader-v0.1-beta-win64.zip`) is **for Windows (64-bit)**.
 
 1. Download `FastDownloader-v0.1-beta-win64.zip` from the latest release.
 2. Extract it to any folder and run `FastDownloader.exe`.
@@ -25,7 +25,7 @@ The pre-compiled executable available in **[GitHub Releases](https://github.com/
 
 ### Installation & Run
 ```bash
-git clone https://github.com/cale-minds/fast-downloader.git
+git clone https://github.com/felipe-cale/fast-downloader.git
 cd fast-downloader
 python -m venv .venv
 ```
@@ -63,4 +63,4 @@ pyinstaller --noconfirm --onefile --windowed --name FastDownloader app.py
 Output: `dist/FastDownloader.app` (and `dist/FastDownloader`)
 
 ---
-**By Calé** | `v0.1 Beta` | [github.com/cale-minds/fast-downloader](https://github.com/cale-minds/fast-downloader)
+**By Calé** | `v0.1 Beta` | [github.com/felipe-cale/fast-downloader](https://github.com/felipe-cale/fast-downloader)

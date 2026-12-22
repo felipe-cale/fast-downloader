@@ -20,7 +20,7 @@ from urllib.parse import unquote, urljoin, urlparse
 import requests
 
 APP_VERSION = "v0.1 Beta"
-REPO_URL = "https://github.com/cale-minds/fast-downloader"
+REPO_URL = "https://github.com/felipe-cale/fast-downloader"
 DEFAULT_DOWNLOAD_DIR = r"D:\downloads" if (os.name == "nt" and os.path.isdir("D:\\")) else str(Path.home() / "Downloads")
 APP_DIR = Path(sys.executable).parent if getattr(sys, "frozen", False) else Path(__file__).parent
 CONFIG_PATH = APP_DIR / "config.json"
@@ -435,7 +435,7 @@ class FastDownloaderApp:
         ).pack(side=LEFT)
         link_lbl = tk.Label(
             footer,
-            text="github.com/cale-minds/fast-downloader",
+            text="github.com/felipe-cale/fast-downloader",
             font=("Segoe UI", 8, "underline"),
             fg="#0969da",
             cursor="hand2",

@@ -13,7 +13,7 @@ Gerenciador de downloads leve com interface gráfica em Python (`tkinter` + `req
 - **Acesso Rápido e Remoção Segura:** Botão **Abrir Diretório** para o item selecionado e confirmação ao remover da fila com opção de enviar o arquivo para a Lixeira.
 
 ## Release Pronto (Windows)
-O executável pré-compilado disponível em **[GitHub Releases](https://github.com/cale-minds/fast-downloader/releases)** (`FastDownloader-v0.1-beta-win64.zip`) é **para Windows (64-bit)**.
+O executável pré-compilado disponível em **[GitHub Releases](https://github.com/felipe-cale/fast-downloader/releases)** (`FastDownloader-v0.1-beta-win64.zip`) é **para Windows (64-bit)**.
 
 1. Baixe o arquivo `FastDownloader-v0.1-beta-win64.zip` na página de Releases.
 2. Extraia em qualquer pasta e execute `FastDownloader.exe`.
@@ -25,7 +25,7 @@ O executável pré-compilado disponível em **[GitHub Releases](https://github.c
 
 ### Instalação e Execução
 ```bash
-git clone https://github.com/cale-minds/fast-downloader.git
+git clone https://github.com/felipe-cale/fast-downloader.git
 cd fast-downloader
 python -m venv .venv
 ```
@@ -63,4 +63,4 @@ pyinstaller --noconfirm --onefile --windowed --name FastDownloader app.py
 Saída: `dist/FastDownloader.app` (e `dist/FastDownloader`)
 
 ---
-**By Calé** | `v0.1 Beta` | [github.com/cale-minds/fast-downloader](https://github.com/cale-minds/fast-downloader)
+**By Calé** | `v0.1 Beta` | [github.com/felipe-cale/fast-downloader](https://github.com/felipe-cale/fast-downloader)
