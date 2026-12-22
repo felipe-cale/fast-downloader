@@ -1,0 +1,13 @@
+.venv/
+build/
+dist/
+release_dist/
+.tmp/
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+*.part
+queue.json
+config.json
+*.zip
